@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://en-crystalvision.onrender.com/sitemap.xml
